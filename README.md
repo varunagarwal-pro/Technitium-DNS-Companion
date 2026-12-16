@@ -253,3 +253,8 @@ These features write data to disk and are disabled unless explicitly enabled/con
 ## License
 
 MIT License - see LICENSE file for details
+
+## Developers & Co-Developers
+
+- **Developer:** Varun Agarwal ([@varunagarwal-pro](https://github.com/varunagarwal-pro))
+- **Co-Developers:** Gemini, Claude, GitHub Copilot
